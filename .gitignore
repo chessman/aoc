@@ -1,3 +1,4 @@
 .metals
 .bsp
 .scala-build
+**/*-input.txt
