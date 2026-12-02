@@ -1,9 +1,9 @@
-(ns aoc.p01
+(ns p01
   (:require [clojure.edn :as edn]
             [clojure.java.io :as io]))
 
 (defn parse []
-  (with-open [rdr (io/reader "data/p01-input.txt")]
+  (with-open [rdr (io/reader "data/p01.txt")]
     (mapv edn/read-string (line-seq rdr))))
 
 (defn part1 [nums]
